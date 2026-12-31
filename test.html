@@ -4,11 +4,11 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>《水滸百業錄》Android 14 日封閉測試招募 | Closed Test</title>
-  <meta name="description" content="只需 3 步加入《水滸百業錄》(Shuihu Baiyelu) Google Play 14 日封閉測試，搶先免費體驗北宋水墨百業人生模擬 RPG。" />
+  <meta name="description" content="只需 3 步加入《水滸百業錄》(Shuihu Baiyelu) Google Play 14 日封閉測試。2027 年 1 月 15 日前，內測版免看廣告一鍵跳過直領全部獎勵。" />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://diamondcm.github.io/test.html" />
   <meta property="og:title" content="《水滸百業錄》Android 14 日封閉測試招募" />
-  <meta property="og:description" content="Join the 14-day Google Play Closed Test for Shuihu Baiyelu (水滸百業錄) — 3 easy steps!" />
+  <meta property="og:description" content="Join the 14-day Google Play Closed Test for Shuihu Baiyelu. Skip ads for free until Jan 15, 2027!" />
   <meta property="og:image" content="https://diamondcm.github.io/assets/feature_banner_1024x500.jpg" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="《水滸百業錄》Android Closed Test" />
@@ -21,15 +21,14 @@
       --surface: #fffdf8;
       --surface-alt: #ebe3d2;
       --ink: #1f1914;
-      --muted: #5a4e41;
+      --muted: #574b3e;
       --seal: #9e2a2b;
-      --seal-hover: #812021;
-      --celadon: #2f5d50;
-      --celadon-hover: #244a40;
+      --seal-hover: #7f1f20;
       --border: #d8cdb8;
       --shadow: 0 10px 28px rgba(31, 25, 20, 0.08);
       --r-card: 14px;
       --r-btn: 8px;
+      --r-stamp: 5px;
     }
     * { box-sizing: border-box; }
     body {
@@ -74,7 +73,7 @@
     .brand img {
       width: 32px;
       height: 32px;
-      border-radius: 8px;
+      border-radius: var(--r-btn);
       border: 1px solid var(--border);
     }
     .nav-right {
@@ -93,7 +92,7 @@
     .lang-toggle {
       display: inline-flex;
       border: 1px solid var(--border);
-      border-radius: 999px;
+      border-radius: var(--r-btn);
       overflow: hidden;
       background: var(--surface);
     }
@@ -126,7 +125,7 @@
       border-radius: var(--r-card);
       overflow: hidden;
       box-shadow: var(--shadow);
-      margin-bottom: 24px;
+      margin-bottom: 22px;
     }
     .banner-card img {
       width: 100%;
@@ -137,21 +136,21 @@
     .banner-meta {
       padding: 22px 26px 24px;
     }
-    .status-pill {
+    .status-stamp {
       display: inline-block;
       font-size: 12px;
       font-weight: 700;
-      letter-spacing: 0.06em;
-      color: var(--celadon);
-      border: 1px solid var(--celadon);
+      letter-spacing: 0.08em;
+      color: #fffdf8;
+      background: var(--seal);
       padding: 3px 10px;
-      border-radius: 999px;
+      border-radius: var(--r-stamp);
       margin-bottom: 10px;
     }
     .banner-meta h1 {
       margin: 0 0 8px;
       font-size: clamp(24px, 3.6vw, 32px);
-      line-height: 1.2;
+      line-height: 1.22;
     }
     .banner-meta p {
       margin: 0;
@@ -159,16 +158,18 @@
       font-size: 15px;
     }
 
-    /* Notice Box */
-    .notice {
-      background: #fbf4e6;
-      border: 1px solid #d9c49e;
-      border-left: 4px solid var(--celadon);
+    /* Prominent Closed-Test Perk Notice */
+    .perk-notice {
+      background: #fdf3f1;
+      border: 1px solid #e3c2be;
+      border-left: 5px solid var(--seal);
       border-radius: var(--r-card);
-      padding: 14px 18px;
+      padding: 16px 20px;
       font-size: 14px;
+      font-weight: 600;
       color: var(--ink);
-      margin-bottom: 28px;
+      margin-bottom: 26px;
+      line-height: 1.65;
     }
 
     /* 3-Step Cards */
@@ -218,7 +219,7 @@
       border: 1px solid transparent;
       cursor: pointer;
       white-space: nowrap;
-      transition: background 0.15s ease, transform 0.1s ease;
+      transition: background 0.15s ease, border-color 0.15s ease, transform 0.1s ease;
     }
     .btn:active { transform: scale(0.985); }
     .btn-seal {
@@ -226,17 +227,61 @@
       color: #fffdf8;
     }
     .btn-seal:hover { background: var(--seal-hover); }
-    .btn-celadon {
-      background: var(--celadon);
+    .btn-ink {
+      background: var(--ink);
       color: #fffdf8;
     }
-    .btn-celadon:hover { background: var(--celadon-hover); }
+    .btn-ink:hover { background: #362c24; }
     .btn-outline {
       background: var(--surface);
       color: var(--ink);
       border-color: var(--border);
     }
-    .btn-outline:hover { border-color: var(--ink); }
+    .btn-outline:hover {
+      border-color: var(--ink);
+      background: var(--surface-alt);
+    }
+
+    /* Embedded Trailer Preview Block */
+    .trailer-section {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--r-card);
+      padding: 24px;
+      box-shadow: 0 6px 18px rgba(31, 25, 20, 0.05);
+      margin-bottom: 26px;
+    }
+    .trailer-section h3 {
+      margin: 0 0 14px;
+      font-size: 18px;
+      border-left: 4px solid var(--seal);
+      padding-left: 10px;
+      line-height: 1.35;
+    }
+    .trailer-frame {
+      background: #1b140f;
+      border: 1px solid #b5945b;
+      border-radius: var(--r-btn);
+      overflow: hidden;
+      aspect-ratio: 16 / 9;
+    }
+    .trailer-frame iframe {
+      width: 100%;
+      height: 100%;
+      border: 0;
+      display: block;
+    }
+    .trailer-fallback {
+      margin: 10px 0 0;
+      font-size: 13px;
+      color: var(--muted);
+    }
+    .trailer-fallback a {
+      color: var(--seal);
+      font-weight: 700;
+      text-decoration: none;
+    }
+    .trailer-fallback a:hover { text-decoration: underline; }
 
     /* Bottom Split: QR Share + Perk / Contact */
     .lower-grid {
@@ -262,7 +307,7 @@
       width: 184px;
       height: 184px;
       border: 1px solid var(--border);
-      border-radius: 10px;
+      border-radius: var(--r-btn);
       padding: 6px;
       background: #fffdf8;
       margin-bottom: 12px;
@@ -284,12 +329,12 @@
       font-size: 14px;
       color: var(--muted);
     }
-    .panel li { margin-bottom: 6px; }
+    .panel li { margin-bottom: 8px; }
     .copy-toast {
       margin-top: 8px;
       font-size: 12px;
       font-weight: 700;
-      color: var(--celadon);
+      color: var(--seal);
       min-height: 18px;
     }
     .pkg-code {
@@ -297,7 +342,7 @@
       background: var(--surface-alt);
       border: 1px solid var(--border);
       padding: 2px 8px;
-      border-radius: 6px;
+      border-radius: var(--r-stamp);
       font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
       font-size: 12px;
       color: var(--ink);
@@ -348,19 +393,19 @@
     <section class="banner-card">
       <img src="./assets/feature_banner_1024x500.jpg" alt="水滸百業錄 封閉測試宣傳橫幅" />
       <div class="banner-meta">
-        <span class="status-pill" data-zh="ANDROID 14 日封閉測試" data-en="ANDROID 14-DAY CLOSED TEST">ANDROID 14 日封閉測試</span>
+        <span class="status-stamp" data-zh="ANDROID 14 日封閉測試" data-en="ANDROID 14-DAY CLOSED TEST">ANDROID 14 日封閉測試</span>
         <h1 data-zh="只需 3 步，加入《水滸百業錄》封閉測試" data-en="Join the Shuihu Baiyelu Closed Test in 3 Steps">只需 3 步，加入《水滸百業錄》封閉測試</h1>
-        <p data-zh="北宋水墨百業人生模擬單機 RPG｜免費搶先體驗、零強制彈窗廣告。請務必依照「01 → 02 → 03」順序點擊，避免 Google Play 顯示找不到頁面。"
-           data-en="A Northern Song ink-wash life-sim &amp; strategy RPG for Android. Please follow steps 01 → 02 → 03 in order using the same Google account so Play Store unlocks access properly.">
-          北宋水墨百業人生模擬單機 RPG｜免費搶先體驗、零強制彈窗廣告。請務必依照「01 → 02 → 03」順序點擊，避免 Google Play 顯示找不到頁面。
+        <p data-zh="北宋水墨單機策略 RPG：2.5D 走位演武 × 雙面厚玉 3D 百八星宿玉牒。請務必依照「01 → 02 → 03」順序點擊。"
+           data-en="A Northern Song ink-wash strategy RPG for Android featuring 2.5D tactical duels and 3D jade cards. Please follow steps 01 → 02 → 03 in order.">
+          北宋水墨單機策略 RPG：2.5D 走位演武 × 雙面厚玉 3D 百八星宿玉牒。請務必依照「01 → 02 → 03」順序點擊。
         </p>
       </div>
     </section>
 
-    <div class="notice"
-         data-zh="溫馨提示：請先完成「步驟 01 加入群組」並確認您使用的瀏覽器與 Google Play 商店為同一個 Google 帳號。若開發者封測版本仍在審核準備中，步驟 02 與 03 將於封測軌道開通後立即生效。"
-         data-en="Note: Please join the Google Group (Step 01) first and keep the same Google account signed in on both your browser and the Play Store app. Steps 02 &amp; 03 activate as soon as the closed testing release is published.">
-      溫馨提示：請先完成「步驟 01 加入群組」並確認您使用的瀏覽器與 Google Play 商店為同一個 Google 帳號。若開發者封測版本仍在審核準備中，步驟 02 與 03 將於封測軌道開通後立即生效。
+    <div class="perk-notice"
+         data-zh="封測限時禮遇（2027 年 1 月 15 日前）：內測期間免看廣告，點擊即可一鍵跳過並直接領取全部星門加成與體力獎勵。請使用同一個 Google 帳號依序完成下方 01 → 02 → 03 步驟。"
+         data-en="Closed-Test Perk (until Jan 15, 2027): Skip ads in one tap and claim all rewarded bonuses for free during closed testing. Please complete steps 01 → 02 → 03 in order using the same Google account.">
+      封測限時禮遇（2027 年 1 月 15 日前）：內測期間免看廣告，點擊即可一鍵跳過並直接領取全部星門加成與體力獎勵。請使用同一個 Google 帳號依序完成下方 01 → 02 → 03 步驟。
     </div>
 
     <section class="steps-grid" aria-label="加入封測三步驟">
@@ -382,7 +427,7 @@
            data-en="After joining the group, open this Google Play opt-in page and tap &quot;Become a tester&quot; to unlock the download link.">
           加入群組後再點此連結，於 Google Play 頁面按下「成為測試員 / Become a tester」完成資格綁定。
         </p>
-        <a class="btn btn-celadon" href="https://play.google.com/apps/testing/com.diamondcm.shuihubaiyelu" target="_blank" rel="noopener"
+        <a class="btn btn-ink" href="https://play.google.com/apps/testing/com.diamondcm.shuihubaiyelu" target="_blank" rel="noopener"
            data-zh="2. 成為測試員 (Opt-in)" data-en="2. Become a Tester">2. 成為測試員 (Opt-in)</a>
       </article>
 
@@ -396,6 +441,29 @@
         <a class="btn btn-outline" href="https://play.google.com/store/apps/details?id=com.diamondcm.shuihubaiyelu" target="_blank" rel="noopener"
            data-zh="3. 前往 Google Play 下載" data-en="3. Open Google Play">3. 前往 Google Play 下載</a>
       </article>
+    </section>
+
+    <section class="trailer-section" aria-label="實機宣傳片預覽">
+      <h3 data-zh="實機宣傳片預覽 · 2.5D 走位演武 × 3D 厚玉啟封"
+          data-en="60 FPS Gameplay Trailer · 2.5D Tactical Duels &amp; 3D Jade Cards">
+        實機宣傳片預覽 · 2.5D 走位演武 × 3D 厚玉啟封
+      </h3>
+      <div class="trailer-frame">
+        <iframe
+          src="https://www.youtube.com/embed/FYDrJU0uDPI?rel=0"
+          title="《水滸百業錄》60 FPS 實機宣傳片"
+          loading="lazy"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+          allowfullscreen>
+        </iframe>
+      </div>
+      <p class="trailer-fallback">
+        <a href="https://www.youtube.com/watch?v=FYDrJU0uDPI" target="_blank" rel="noopener"
+           data-zh="若無法載入播放器，請點此前往 YouTube 觀看 1080p60 原片"
+           data-en="Cannot load player? Watch the 1080p60 trailer directly on YouTube">
+          若無法載入播放器，請點此前往 YouTube 觀看 1080p60 原片
+        </a>
+      </p>
     </section>
 
     <section class="lower-grid">
@@ -412,6 +480,10 @@
       <div class="panel">
         <h3 data-zh="封測答謝與回饋方式" data-en="Tester Perks &amp; Feedback">封測答謝與回饋方式</h3>
         <ul>
+          <li data-zh="內測跳廣告福利：2027 年 1 月 15 日前，內測版可直接一鍵跳過廣告，免費領取全部獎勵加成與體力補充。"
+              data-en="Ad-skip perk: Until Jan 15, 2027, closed-test players can skip ads in one tap and claim all rewarded bonuses for free.">
+            內測跳廣告福利：2027 年 1 月 15 日前，內測版可直接一鍵跳過廣告，免費領取全部獎勵加成與體力補充。
+          </li>
           <li data-zh="首測回饋禮遇：凡參與測試並於群組或信箱提供建議的玩家，皆有機會列名正式版《首測俠客銘謝錄》。"
               data-en="Credits honor: Testers who share helpful feedback can be featured in the release version's First-Wave Credits.">
             首測回饋禮遇：凡參與測試並於群組或信箱提供建議的玩家，皆有機會列名正式版《首測俠客銘謝錄》。
@@ -421,7 +493,7 @@
             14 天測試建議：請保留應用程式至少 14 天，每逢更新通知可打開體驗新優化（單機離線遊玩，不需註冊）。
           </li>
           <li data-zh="互測歡迎 (Test for Test)：若您也是 Google Play 開發者，歡迎於群組貼出您的測試連結，我一定親自回測 14 天！"
-              data-en="Test-for-Test welcome: Fellow indie devs—drop your Group + Play links in our group and I will gladly test yours back for 14 days!">
+              data-en="Test-for-Test welcome: Fellow indie devs, drop your Group + Play links in our group and I will gladly test yours back for 14 days!">
             互測歡迎 (Test for Test)：若您也是 Google Play 開發者，歡迎於群組貼出您的測試連結，我一定親自回測 14 天！
           </li>
           <li>
@@ -438,7 +510,7 @@
   </main>
 
   <footer>
-    <span>&copy; 2026 水滸百業錄 (Shuihu Baiyelu)</span>
+    <span>&copy; 2026–2027 水滸百業錄 (Shuihu Baiyelu)</span>
     <a href="./index.html" data-zh="首頁" data-en="Home">首頁</a>
     <a href="./privacy.html" data-zh="隱私權政策" data-en="Privacy Policy">隱私權政策</a>
   </footer>
